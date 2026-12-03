@@ -207,6 +207,48 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  .pc.go *{animation:none!important}
  .replay{display:none}
 }
+
+.zones{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media (max-width:1100px){.zones{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.zones{grid-template-columns:1fr}}
+.zone{position:relative;display:flex;flex-direction:column;border-radius:18px;background:linear-gradient(180deg,#1d1530,#120d1c);border:1px solid #2f2445;overflow:hidden;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;min-width:0}
+.zone:hover{transform:translateY(-4px);border-color:#7c3aed;box-shadow:0 18px 40px -16px rgba(124,58,237,.55)}
+.zone-vip{border-color:rgba(255,210,31,.55);box-shadow:0 0 0 1px rgba(255,210,31,.2),0 18px 50px -20px rgba(255,210,31,.35)}
+.zone-vip:hover{border-color:#ffd21f;box-shadow:0 18px 50px -14px rgba(255,210,31,.45)}
+.zart{position:relative;aspect-ratio:240/150;background:radial-gradient(80% 90% at 50% 100%,rgba(124,58,237,.42),transparent 70%),linear-gradient(180deg,#160f24,#1d1530);border-bottom:1px solid #2f2445;display:grid;place-items:center;padding:14px 10px 6px}
+.zone-vip .zart{background:radial-gradient(80% 90% at 50% 100%,rgba(255,210,31,.22),transparent 70%),linear-gradient(180deg,#160f24,#1d1530)}
+.zart svg{width:100%;height:100%;overflow:visible}
+.zart .zl,.zart .zl *{fill:none;stroke:#b794ff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 5px rgba(183,148,255,.7))}
+.zart .zs{fill:rgba(124,58,237,.28);stroke:none}
+.zart .zs rect{fill:rgba(124,58,237,.28)}
+.zart .za{fill:none;stroke:#ffd21f;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px rgba(255,210,31,.75))}
+.zart .zcrown{fill:rgba(255,210,31,.18)}
+.zart .zt{font:800 11px "Tektur",sans-serif;fill:#ffd21f;text-anchor:middle;letter-spacing:.08em}
+.ztag{position:absolute;top:12px;left:12px;background:#ffd21f;color:#140d1d;font:800 .7rem "Tektur",sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:5px 9px;border-radius:6px}
+.zbody{display:flex;flex-direction:column;gap:10px;padding:20px 20px 22px;flex:1}
+.zk{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:#a093b4;font-weight:700}
+.zbody h3{margin:0;font:800 1.45rem/1.1 "Tektur",sans-serif;text-transform:uppercase;letter-spacing:.02em;color:#fff}
+.zbody ul{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:7px}
+.zbody li{position:relative;padding-left:18px;color:#d3c9e2;font-size:.92rem;line-height:1.35}
+.zbody li::before{content:"";position:absolute;left:0;top:.5em;width:7px;height:7px;border-radius:2px;background:#7c3aed;box-shadow:0 0 8px #7c3aed}
+.zone-vip li::before{background:#ffd21f;box-shadow:0 0 8px #ffd21f}
+.zprice{margin-top:auto;padding-top:12px;display:flex;align-items:baseline;gap:6px;border-top:1px dashed #2f2445}
+.zprice span{color:#a093b4;font-size:.85rem}
+.zprice b{font:800 2.1rem/1 "Tektur",sans-serif;color:#ffd21f;text-shadow:0 0 18px rgba(255,210,31,.35)}
+.zextra{font-size:.82rem;color:#a093b4;margin-top:-4px}
+.zbtn{width:100%;margin-top:6px}
+.zone:not(.zone-vip) .zbtn{background:transparent;color:#ffd21f;box-shadow:inset 0 0 0 1.5px #ffd21f}
+.zone:not(.zone-vip) .zbtn:hover{background:#ffd21f;color:#140d1d;filter:none}
+.zwide{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+@media (max-width:800px){.zwide{grid-template-columns:1fr}}
+.zw{display:flex;gap:18px;align-items:center;border-radius:18px;border:1px solid #2f2445;background:linear-gradient(90deg,#24123f,#140d1f 70%);padding:20px 24px;min-width:0}
+.zw svg{flex:none;width:96px;height:72px;overflow:visible}
+.zw .zl{fill:none;stroke:#b794ff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 5px rgba(183,148,255,.7))}
+.zw .za{fill:none;stroke:#ffd21f;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px rgba(255,210,31,.75))}
+.zw h3{margin:0 0 6px;font:800 1.15rem "Tektur",sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.zw p{margin:0;color:#d3c9e2;font-size:.94rem}
+.zw a{color:#ffd21f}
+@media (prefers-reduced-motion:reduce){.zone,.zone:hover{transition:none;transform:none}}
 :root{color-scheme:dark}
 .band{background:radial-gradient(120% 140% at 0% 0%,#3b1470 0%,#1b0e30 55%,#0e0a16 100%)}
 .hero{background:radial-gradient(70% 90% at 100% 0%,rgba(124,58,237,.28),transparent 70%)}
@@ -377,8 +419,68 @@ input[type=date],input[type=time]{color-scheme:dark}
 </section>
 <section id="services">
  <div class="in">
-  <div class="head"><div><div class="eyebrow">Зони клубу</div><h2>Грай сам, з командою або всією компанією</h2></div><p class="sub">Чотири зони під різний формат — від швидкої катки після роботи до ночі з друзями.</p></div>
-  <div class="grid"><div class="card"><div class="n">01</div><h3>PC Zone</h3><p>Intel i3-10105F, RTX 4060, монітори 27" 165 Гц, периферія й крісла Hator.</p><div class="price">від 90 грн/год</div></div><div class="card"><div class="n">02</div><h3>VIP Zone</h3><p>Intel i5-10600KF, RTX 5060, монітори 27" 240 Гц з відгуком 0.5 мс.</p><div class="price">від 120 грн/год</div></div><div class="card"><div class="n">03</div><h3>PlayStation 4 і 5</h3><p>4 консолі, крісла Cougar, понад 30 ігор: файтинги, спорт, хорори, сюжетні, дитячі.</p><div class="price">від 150 грн/год</div></div><div class="card"><div class="n">04</div><h3>Lounge Zone</h3><p>Для компанії: PS5, фільми й спортивні трансляції, настільні ігри, музика.</p><div class="price">від 220 грн/год за компанію</div></div><div class="card"><div class="n">05</div><h3>Турніри</h3><p>Регулярні турніри з CS, Dota 2 і FIFA.</p><div class="price">Розклад — <span class="fill">додамо</span></div></div><div class="card"><div class="n">06</div><h3>Їжа, напої та музика</h3><p>Смачна їжа та напої, не відходячи від ігрового місця.</p><div class="price">Меню — <span class="fill">додамо</span></div></div></div>
+  <div class="head"><div><div class="eyebrow">Зони клубу</div><h2>Обери, як грати сьогодні</h2></div><p class="sub">Чотири зони під різний формат — від швидкої катки після роботи до ночі з друзями.</p></div>
+  <div class="zones"><article class="zone" style="--i:0">
+   <div class="zart"><svg viewBox="0 0 240 140" aria-hidden="true"><g class="zl"><path d="M20 112 H220"/>
+      <rect x="28" y="52" width="52" height="34" rx="3"/><path d="M54 86 V100 M44 100 H64"/>
+      <rect x="94" y="52" width="52" height="34" rx="3"/><path d="M120 86 V100 M110 100 H130"/>
+      <rect x="160" y="52" width="52" height="34" rx="3"/><path d="M186 86 V100 M176 100 H196"/></g>
+      <g class="zs"><rect x="33" y="57" width="42" height="24" rx="1"/><rect x="99" y="57" width="42" height="24" rx="1"/><rect x="165" y="57" width="42" height="24" rx="1"/></g>
+      <path class="za" d="M36 75 L48 66 L56 72 L70 61"/><path class="za" d="M102 76 H138 M102 70 H126"/><circle class="za" cx="186" cy="69" r="7"/></svg></div>
+   <div class="zbody">
+    <div class="zk">Щоденна гра з комфортом</div>
+    <h3>PC Zone</h3>
+    <ul><li>NVIDIA RTX 4060</li><li>Монітори 27" · 165 Гц</li><li>Периферія й крісла Hator</li></ul>
+    <div class="zprice"><span>від</span><b>90 ₴</b><span>/год</span></div>
+    <div class="zextra">Кібер ніч — від 350 ₴</div>
+    <a class="btn zbtn" href="#book" data-zone="pc">Забронювати</a>
+   </div>
+  </article><article class="zone zone-vip" style="--i:1">
+   <div class="zart"><svg viewBox="0 0 240 140" aria-hidden="true"><g class="zl"><path d="M20 118 H220"/><rect x="62" y="46" width="116" height="62" rx="5"/><path d="M120 108 V118"/></g>
+      <rect class="zs" x="69" y="53" width="102" height="48" rx="2"/>
+      <path class="za zcrown" d="M98 30 L106 14 L120 24 L134 14 L142 30 Z"/>
+      <text class="zt" x="120" y="70">240 Hz</text><path class="za" d="M80 96 L100 84 L114 90 L138 78 L160 86"/></svg><span class="ztag">Найпотужніше</span></div>
+   <div class="zbody">
+    <div class="zk">Максимум FPS</div>
+    <h3>VIP Zone</h3>
+    <ul><li>NVIDIA RTX 5060 · Intel i5</li><li>Монітори 27" · 240 Гц</li><li>Відгук 0,5 мс, топова периферія Hator</li></ul>
+    <div class="zprice"><span>від</span><b>120 ₴</b><span>/год</span></div>
+    <div class="zextra">Кібер ніч — від 500 ₴</div>
+    <a class="btn zbtn" href="#book" data-zone="vip">Забронювати</a>
+   </div>
+  </article><article class="zone" style="--i:2">
+   <div class="zart"><svg viewBox="0 0 240 140" aria-hidden="true"><path class="zl" d="M74 48 H166 C190 48 204 68 210 96 C214 116 200 128 186 118 L166 100 H74 L54 118 C40 128 26 116 30 96 C36 68 50 48 74 48 Z"/>
+      <path class="za" d="M80 68 V88 M70 78 H90"/>
+      <circle class="za" cx="156" cy="70" r="4.5"/><circle class="za" cx="168" cy="82" r="4.5"/><circle class="za" cx="144" cy="82" r="4.5"/><circle class="za" cx="156" cy="94" r="4.5"/>
+      <circle class="zl" cx="102" cy="98" r="7"/><circle class="zl" cx="138" cy="98" r="7"/><path class="zl" d="M112 62 H128"/></svg></div>
+   <div class="zbody">
+    <div class="zk">Консолі PS4 і PS5</div>
+    <h3>PlayStation</h3>
+    <ul><li>4 консолі PS4 / PS5</li><li>Крісла Cougar</li><li>Понад 30 ігор на будь-який смак</li></ul>
+    <div class="zprice"><span>від</span><b>150 ₴</b><span>/год</span></div>
+    <div class="zextra">PS5 — від 180 ₴/год</div>
+    <a class="btn zbtn" href="#book" data-zone="ps5">Забронювати</a>
+   </div>
+  </article><article class="zone" style="--i:3">
+   <div class="zart"><svg viewBox="0 0 240 140" aria-hidden="true"><g class="zl"><rect x="70" y="12" width="100" height="56" rx="4"/><path d="M120 68 V76 M102 76 H138"/>
+      <path d="M40 104 V96 C40 88 46 84 54 84 H186 C194 84 200 88 200 96 V104"/>
+      <rect x="30" y="100" width="180" height="20" rx="8"/><path d="M40 120 V128 M200 120 V128"/></g>
+      <rect class="zs" x="77" y="19" width="86" height="42" rx="2"/>
+      <path class="za" d="M110 32 L132 40 L110 48 Z"/></svg></div>
+   <div class="zbody">
+    <div class="zk">Для всієї компанії</div>
+    <h3>Lounge Zone</h3>
+    <ul><li>PS5 і великий екран</li><li>Фільми та спортивні трансляції</li><li>Настільні ігри, музика</li></ul>
+    <div class="zprice"><span>від</span><b>220 ₴</b><span>/год</span></div>
+    <div class="zextra">Ціна за компанію 2–3 людей</div>
+    <a class="btn zbtn" href="#book" data-zone="lounge">Забронювати</a>
+   </div>
+  </article></div>
+  <div class="zwide">
+   <div class="zw"><svg viewBox="0 0 120 90" aria-hidden="true"><path class="za" d="M40 18 H80 V40 C80 54 70 62 60 62 C50 62 40 54 40 40 Z"/><path class="zl" d="M40 26 H28 C28 40 34 46 42 47 M80 26 H92 C92 40 86 46 78 47 M60 62 V74 M46 80 H74 M50 74 H70"/></svg><div><h3>Турніри з CS, Dota 2 і FIFA</h3><p>Регулярні турніри в клубі. Анонси й реєстрація — в Instagram <a href="https://www.instagram.com/tanos_cyberclub/" target="_blank" rel="noopener">@tanos_cyberclub</a>.</p></div></div>
+   <div class="zw"><svg viewBox="0 0 120 90" aria-hidden="true"><path class="zl" d="M34 30 H66 L62 80 H38 Z"/><path class="za" d="M54 30 L60 12 H70"/><path class="zl" d="M36 46 H64"/>
+      <path class="za" d="M76 50 C76 40 84 34 96 34 C108 34 116 40 116 50 Z"/><path class="zl" d="M74 56 H118 M76 62 C76 72 116 72 116 62"/></svg><div><h3>Їжа, напої та музика</h3><p>Перекус і напої, не відходячи від ігрового місця. Замовляй у адміністратора.</p></div></div>
+  </div>
  </div>
 </section>
 
@@ -467,6 +569,12 @@ var SITE_FORMS=(function(){
   if(r.top>innerHeight||r.bottom<0){s.classList.remove('go');
    var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){s.classList.add('go');io.disconnect()}},{threshold:.35});io.observe(s)}}
 })();
+
+(function(){document.querySelectorAll('.zbtn[data-zone]').forEach(function(a){a.addEventListener('click',function(){
+ var z=document.getElementById('zone');if(!z)return;z.value=a.getAttribute('data-zone');
+ var p=document.getElementById('ppl');if(z.value==='lounge'&&p&&+p.value<2)p.value='2';
+ z.dispatchEvent(new Event('change',{bubbles:true}));
+})})})();
 
 (function(){
  var PR={"pc": {"1": [90, 100], "3": [240, 270], "5": [370, 400], "night": [350, 400]}, "vip": {"1": [120, 130], "3": [300, 330], "5": [500, 550], "night": [500, 550]}, "ps4": {"1": [150, 150], "3": [350, 350], "5": [500, 500], "night": [400, 450]}, "ps5": {"1": [180, 180], "3": [460, 460], "5": [650, 650], "night": [550, 650]}, "lounge3": {"1": [220, 220], "3": [600, 600], "5": [850, 850], "night": [700, 850]}, "lounge6": {"1": [300, 300], "3": [750, 750], "5": [1100, 1100], "night": [1000, 1200]}};
