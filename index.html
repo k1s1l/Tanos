@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tanos — кіберклуб у центрі Запоріжжя, 24/7</title>
+<meta name="description" content="21 потужний ПК, PlayStation 4 і 5, VR. Цілодобово на бульварі Шевченка, 20. Турніри з CS, Dota 2 і FIFA, кухня. Бронюй місце онлайн.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tanos — кіберклуб у центрі Запоріжжя, 24/7">
+<meta property="og:description" content="21 потужний ПК, PlayStation 4 і 5, VR. Цілодобово на бульварі Шевченка, 20. Турніри з CS, Dota 2 і FIFA, кухня. Бронюй місце онлайн.">
+<meta property="og:image" content="https://k1s1l.github.io/Tanos/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://k1s1l.github.io/Tanos/">
+<meta property="og:locale" content="uk_UA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b0e30">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffd21f'/%3E%3Ctext x='32' y='43' font-family='Arial Black,Arial' font-weight='900' font-size='40' fill='%23140d1d' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tektur:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="preload" as="image" href="img/02.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "EntertainmentBusiness", "name": "Кіберклуб Tanos", "telephone": "+380669796397", "address": {"@type": "PostalAddress", "streetAddress": "бульвар Шевченка, 20", "addressLocality": "Запоріжжя", "addressCountry": "UA"}, "image": "https://k1s1l.github.io/Tanos/img/og.jpg", "url": "https://k1s1l.github.io/Tanos/", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": 94}}</script>
+<style>
+/* Layout: night cyberclub — the club's own purple and stencil yellow on near-black, booking form as the hook */
+:root{--bg:#0e0a16;--surface:#171122;--field:#211932;--ink:#f4f0fa;--ink-2:#d3c9e2;--muted:#a093b4;--line:#2e2442;--accent:#ffd21f;--accent-ink:#140d1d;--accent-text:#ffd21f;--accent-on-dark:#ffd21f;--dark:#1b0e30;--on-dark:#ffffff;--on-dark-muted:#c9b9e0;--header-bg:rgba(14,10,22,.9);--fill-bg:#3d3206;--fill-ink:#ffe27a;--star:#ffd21f;--r:14px;--r-sm:8px;--r-btn:8px;--display:"Tektur","Russo One","Arial Black",sans-serif;--body:"Inter",system-ui,sans-serif;--h-weight:800;--h3-weight:700;--h-ls:0.01em;--h-case:uppercase;--logo-weight:800;--logo-ls:0.04em;--logo-case:uppercase;color-scheme:light}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+.in{max-width:1180px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.demo{background:var(--dark);color:var(--on-dark-muted);font-size:.8rem;text-align:center;padding:8px 16px}
+.demo b{color:var(--on-dark)}
+header{position:sticky;top:0;z-index:20;background:var(--header-bg);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.logo .mark{flex:none;width:40px;height:40px;border-radius:var(--r-sm);background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font:800 1.05rem var(--display)}
+.logo b{display:block;font:var(--logo-weight) 1.08rem/1.1 var(--display);letter-spacing:var(--logo-ls);text-transform:var(--logo-case)}
+.logo small{display:block;font-size:.72rem;color:var(--muted);line-height:1.2;margin-top:2px}
+nav{display:flex;gap:22px;font-size:.92rem;font-weight:500}
+nav a{text-decoration:none;color:var(--ink)}
+nav a:hover{color:var(--accent-text)}
+.hphone{font-weight:700;text-decoration:none;white-space:nowrap}
+@media (max-width:980px){nav{display:none}}
+@media (max-width:560px){.hphone{display:none}}
+@media (max-width:700px){header .btn{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 .95rem var(--body);background:var(--accent);color:var(--accent-ink);text-decoration:none;border:0;border-radius:var(--r-btn);padding:14px 24px;cursor:pointer;transition:filter .2s,transform .2s}
+.btn:hover{filter:brightness(1.07)}
+.btn:active{transform:translateY(1px)}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.alt:hover{background:var(--ink);color:var(--surface);filter:none}
+.btn.dark{background:var(--dark);color:var(--on-dark)}
+.hero{padding-block:52px 64px}
+.hero .in{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero .in>*{min-width:0}
+.eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--accent-text)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance}
+h1{font-weight:var(--h-weight);font-size:clamp(2.1rem,4.8vw,3.9rem);line-height:1.04;letter-spacing:var(--h-ls);text-transform:var(--h-case);margin:14px 0 18px}
+h1 em{font-style:normal;color:var(--accent-text)}
+.lead{font-size:1.12rem;color:var(--ink-2);max-width:34em;margin:0 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:28px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
+.facts div{font-size:.84rem;color:var(--muted);line-height:1.35}
+.facts b{display:block;font:var(--h-weight) 1.45rem/1.1 var(--display);color:var(--ink);margin-bottom:4px}
+@media (max-width:560px){.facts{grid-template-columns:1fr 1fr;gap:18px}}
+.visual{position:relative;display:grid;gap:12px}
+.visual img{width:100%;height:100%;object-fit:cover;border-radius:var(--r)}
+.visual.v3{grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr}
+.visual.v3 img:first-child{grid-row:span 2;aspect-ratio:3/4}
+.visual.v3 img:not(:first-child){aspect-ratio:1}
+.visual.v2{grid-template-columns:1.3fr 1fr;align-items:stretch}
+.visual.v2 img{aspect-ratio:3/3.9}
+.visual.v1 img{aspect-ratio:4/3.2}
+.badge{position:absolute;left:-14px;bottom:22px;background:var(--surface);border-radius:var(--r);box-shadow:0 10px 30px rgba(0,0,0,.14);padding:14px 18px;display:flex;gap:12px;align-items:center;max-width:270px}
+.badge b{font:var(--h-weight) 1.7rem/1 var(--display);color:var(--accent-text);white-space:nowrap}
+.badge span{font-size:.82rem;line-height:1.3;color:var(--ink-2)}
+@media (max-width:900px){.hero .in{grid-template-columns:1fr;gap:34px}.hero{padding-block:32px 48px}.badge{left:12px}}
+section{padding-block:76px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.head>div{max-width:640px}
+h2{font-weight:var(--h-weight);font-size:clamp(1.7rem,3.2vw,2.6rem);line-height:1.08;letter-spacing:var(--h-ls);text-transform:var(--h-case);margin:8px 0 0}
+.sub{color:var(--muted);max-width:38em;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px 22px 20px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card .n{font:700 .78rem var(--display);color:var(--accent-text);letter-spacing:.06em}
+.card h3{font-weight:var(--h3-weight);font-size:1.08rem;line-height:1.25;margin:0;text-transform:none;letter-spacing:0}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .price{margin-top:auto;padding-top:8px;font-size:.88rem;color:var(--muted)}
+.fill{background:var(--fill-bg);color:var(--fill-ink);border-radius:5px;padding:1px 6px;font-size:.86em;font-weight:700;white-space:nowrap}
+.band{background:var(--dark);color:var(--on-dark)}
+.band .sub{color:var(--on-dark-muted)}
+.band h2{color:var(--on-dark)}
+.band .eyebrow{color:var(--accent-on-dark)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.split>*{min-width:0}
+@media (max-width:900px){.split{grid-template-columns:1fr;gap:30px}}
+.steps{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:16px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:42px 1fr;gap:14px;counter-increment:s}
+.steps li::before{content:counter(s);width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font:700 1rem var(--display);background:var(--accent);color:var(--accent-ink)}
+.steps b{display:block}
+.steps span{color:var(--muted);font-size:.94rem}
+.band .steps span{color:var(--on-dark-muted)}
+.tool{background:var(--surface);color:var(--ink);border-radius:var(--r);padding:26px;box-shadow:0 18px 50px rgba(0,0,0,.18);display:grid;gap:14px}
+.tool h3{margin:0;font-weight:var(--h3-weight);font-size:1.2rem;text-transform:none;letter-spacing:0}
+.tool .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:420px){.tool .row{grid-template-columns:1fr}}
+label{display:grid;gap:6px;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+input,select,textarea{font:500 1rem var(--body);color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:var(--r-sm);padding:12px 13px;width:100%;min-width:0}
+textarea{min-height:92px;resize:vertical}
+.result{background:var(--fill-bg);border-radius:var(--r-sm);padding:14px 16px;color:var(--ink);font-size:.95rem}
+.result b{font:var(--h-weight) 1.5rem/1.2 var(--display);color:var(--accent-text);display:block}
+.note{font-size:.8rem;color:var(--muted);margin:0}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.revs{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.rev{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:12px;margin:0}
+.rev .stars{color:var(--star);letter-spacing:2px;font-size:.95rem}
+.rev blockquote{margin:0;color:var(--ink-2);font-size:.96rem}
+.rev figcaption{margin-top:auto;font-size:.8rem;color:var(--muted)}
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-weight:700;font-size:1.04rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent-text);font:700 1.3rem/1 var(--display)}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--ink-2)}
+.contact{background:var(--surface);border-top:1px solid var(--line)}
+.cinfo{display:grid;gap:18px;margin-top:26px}
+.cinfo div{display:grid;gap:2px}
+.cinfo small{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.cinfo a,.cinfo span{font-size:1.08rem;font-weight:700;text-decoration:none}
+.cinfo a:hover{color:var(--accent-text)}
+form.f{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form.f .full{grid-column:1/-1}
+@media (max-width:520px){form.f{grid-template-columns:1fr}}
+.ok{grid-column:1/-1;background:var(--fill-bg);color:var(--ink);border-radius:var(--r-sm);padding:14px 16px;font-weight:600}
+footer{padding-block:28px;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line)}
+footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mbar{display:none}
+@media (max-width:700px){
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:10px;background:var(--surface);border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+ .mbar .btn{flex:1;padding:12px}
+ footer{padding-bottom:96px}
+}
+
+:root{color-scheme:dark}
+.band{background:radial-gradient(120% 140% at 0% 0%,#3b1470 0%,#1b0e30 55%,#0e0a16 100%)}
+.hero{background:radial-gradient(70% 90% at 100% 0%,rgba(124,58,237,.28),transparent 70%)}
+h1 em{color:var(--accent);text-shadow:0 0 28px rgba(255,210,31,.35)}
+h1{font-size:clamp(1.7rem,3.7vw,2.9rem);overflow-wrap:anywhere}
+.btn.alt{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.card{background:linear-gradient(180deg,#1c1529,#151020)}
+.card .n{color:var(--accent)}
+.prices .card h3{font-family:var(--display);text-transform:uppercase;font-size:1.15rem}
+.prices .pr{margin-top:auto;padding-top:10px;font:800 1.1rem var(--display)}
+.visual.v3 img:nth-child(2){object-fit:contain;background:#2a0f4a}
+.rev{background:#171122}
+input[type=date],input[type=time]{color-scheme:dark}
+</style>
+</head>
+<body>
+<div class="demo"><b>Демо-концепт сайту</b> для кіберклубу Tanos · ціни та деталі, позначені кольором, заповнимо разом з вами</div>
+<header>
+ <div class="in">
+  <a class="logo" href="#top"><span class="mark" aria-hidden="true">T</span><span><b>Tanos</b><small>кіберклуб · 24/7 · Запоріжжя</small></span></a>
+  <nav aria-label="Розділи"><a href="#book">Бронювання</a><a href="#prices">Ціни</a><a href="#services">Що є в клубі</a><a href="#reviews">Відгуки</a><a href="#contacts">Контакти</a></nav>
+  <a class="hphone" href="tel:+380669796397">066 979 63 97</a>
+  <a class="btn" href="#contacts">Забронювати</a>
+ </div>
+</header>
+<main id="top">
+<section class="hero">
+ <div class="in">
+  <div>
+   <div class="eyebrow">Кіберклуб · бульвар Шевченка, 20 · цілодобово</div>
+   <h1>Найатмосферніший кіберклуб <em>твого міста</em></h1>
+   <p class="lead">21 потужний ПК, PlayStation 4 і 5, VR. Турніри з CS, Dota 2 і FIFA, кухня з їжею та напоями. Працюємо цілодобово в самому центрі Запоріжжя.</p>
+   <div class="cta"><a class="btn" href="#contacts">Забронювати місце</a><a class="btn alt" href="tel:+380669796397">Подзвонити</a></div>
+   <div class="facts"><div><b>21</b>потужний ігровий ПК</div><div><b>24/7</b>працюємо цілодобово</div><div><b>4.9★</b>94 відгуки на ТОП-20</div></div>
+  </div>
+  <div class="visual v3"><img src="img/02.jpg" width="619" height="1100" alt="Гравці в залі кіберклубу Tanos"><img src="img/00.jpg" width="1024" height="1024" alt="Логотип кіберклубу Tanos" loading="lazy"><img src="img/01.jpg" width="619" height="1100" alt="Ігровий ПК з підсвіткою в клубі Tanos" loading="lazy"></div>
+ </div>
+</section>
+<section id="book" class="band">
+ <div class="in split">
+  <div>
+   <div class="eyebrow">Бронювання</div>
+   <h2>Забронюй місце — і воно чекатиме саме на тебе</h2>
+   <p class="sub" style="margin-top:14px">Обери зону, дату й час. Адміністратор підтвердить бронь у Telegram, а місце буде закріплене за тобою.</p>
+   <ol class="steps">
+    <li><div><b>Обери зону</b><span>ПК, PlayStation 5, PlayStation 4 або VR.</span></div></li>
+    <li><div><b>Дата, час і кількість гравців</b><span>Приходь сам або забронюй кілька місць поруч для команди.</span></div></li>
+    <li><div><b>Підтвердження</b><span>Отримаєш номер місця — і воно гарантовано буде вільне.</span></div></li>
+   </ol>
+  </div>
+  <form class="tool" id="bookf" novalidate>
+   <h3>Бронювання місця</h3>
+   <div class="row">
+    <label>Зона<select id="zone"><option>ПК</option><option>PlayStation 5</option><option>PlayStation 4</option><option>VR</option></select></label>
+    <label>Гравців<select id="ppl"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></label>
+   </div>
+   <div class="row">
+    <label>Дата<input id="bdate" type="date"></label>
+    <label>Час<input id="btime" type="time" value="19:00" step="1800"></label>
+   </div>
+   <div class="row">
+    <label>Тривалість<select id="dur"><option>1 година</option><option selected>2 години</option><option>3 години</option><option>5 годин</option><option>Ніч</option></select></label>
+    <label>Телефон<input id="bphone" type="tel" autocomplete="tel" placeholder="+38 0__ ___ __ __"></label>
+   </div>
+   <div class="result" id="bsum"></div>
+   <button class="btn" type="submit">Забронювати</button>
+   <p class="note" id="bok" hidden>Це демо-версія: бронь нікуди не надсилається. На робочому сайті вона одразу прийде адміністратору в Telegram.</p>
+  </form>
+ </div>
+</section>
+<section id="prices" style="padding-bottom:0">
+ <div class="in">
+  <div class="head"><div><div class="eyebrow">Ціни</div><h2>Скільки коштує грати</h2></div><p class="sub">Погодинна оплата та пакети. Ціни заповнимо разом з вами.</p></div>
+  <div class="grid prices">
+   <div class="card"><h3>ПК</h3><p>Потужні ігрові комп'ютери, крісла Hator.</p><div class="pr"><span class="fill">___ грн/год</span></div></div>
+   <div class="card"><h3>PlayStation 5</h3><p>FIFA та інші хіти для гри з друзями.</p><div class="pr"><span class="fill">___ грн/год</span></div></div>
+   <div class="card"><h3>PlayStation 4</h3><p>Для компанії друзів і турнірів.</p><div class="pr"><span class="fill">___ грн/год</span></div></div>
+   <div class="card"><h3>Нічний пакет</h3><p>Грай всю ніч за фіксовану ціну.</p><div class="pr"><span class="fill">___ грн</span></div></div>
+  </div>
+ </div>
+</section>
+<section id="services">
+ <div class="in">
+  <div class="head"><div><div class="eyebrow">Що є в клубі</div><h2>Все для гри — і для відпочинку між катками</h2></div><p class="sub">Приходь сам, з друзями або всією командою. У клубі є все, щоб залишитися надовго.</p></div>
+  <div class="grid"><div class="card"><div class="n">01</div><h3>21 ігровий ПК</h3><p>Потужні комп'ютери з підсвіткою і нові крісла Hator.</p><div class="price">Конфігурація ПК — <span class="fill">вкажіть залізо</span></div></div><div class="card"><div class="n">02</div><h3>PlayStation 5 і PS4</h3><p>Консольна зона для FIFA, файтингів і кооперативу.</p><div class="price">Ігри — <span class="fill">список</span></div></div><div class="card"><div class="n">03</div><h3>VR</h3><p>Віртуальна реальність — спробуй те, чого немає вдома.</p><div class="price"><span class="fill">ігри та ціна</span></div></div><div class="card"><div class="n">04</div><h3>Турніри</h3><p>Регулярні турніри з CS, Dota 2 і FIFA.</p><div class="price">Розклад — <span class="fill">додамо</span></div></div><div class="card"><div class="n">05</div><h3>Кухня й напої</h3><p>Смачна їжа та напої, не відходячи від ігрового місця.</p><div class="price">Меню — <span class="fill">додамо</span></div></div><div class="card"><div class="n">06</div><h3>Цілодобово</h3><p>Нічні сесії з друзями або гра після роботи — клуб відкритий 24/7.</p><div class="price">Нічний пакет — <span class="fill">ціна</span></div></div></div>
+ </div>
+</section>
+
+<section id="gallery" style="padding-top:76px">
+ <div class="in">
+  <div class="head"><div><div class="eyebrow">Фото</div><h2>Атмосфера клубу</h2></div><p class="sub">Тут буде більше фото: зал, консольна зона, VR, турніри й кухня.</p></div>
+  <div class="gal"><img src="img/02.jpg" width="619" height="1100" alt="Зал кіберклубу" loading="lazy"><img src="img/01.jpg" width="619" height="1100" alt="Ігрове місце з підсвіткою" loading="lazy"><img src="img/00.jpg" width="1024" height="1024" alt="Логотип Tanos" loading="lazy"></div>
+ </div>
+</section>
+<section id="reviews" style="padding-top:0">
+ <div class="in">
+  <div class="head"><div><div class="eyebrow">Відгуки</div><h2>Що кажуть гравці</h2></div><p class="sub">Справжні відгуки з картки клубу на ТОП-20. Середня оцінка — 4.9 з 94 відгуків.</p></div>
+  <div class="revs"><figure class="rev"><div class="stars" aria-label="Оцінка 5 з 5">★★★★★</div><blockquote>«Декілька разів вже приходив в це місце — і кожного разу залишались ще більш приємні враження. Техніка вся працює ідеально, нові крісла від Hator — за них окреме дякую. Весь персонал спілкується дуже ввічливо та привітно. На рахунок їжі — тут також все смачно.»</blockquote><figcaption>Відгук на ТОП-20 · 15.07.2025</figcaption></figure><figure class="rev"><div class="stars" aria-label="Оцінка 5 з 5">★★★★★</div><blockquote>«Залишись приємні перші враження від цього кібер клубу. Вся техніка працює добре. Персонал ввічливий. Танос — топ. Portal пасе задніх»</blockquote><figcaption>Відгук на ТОП-20 · 01.07.2025</figcaption></figure><figure class="rev"><div class="stars" aria-label="Оцінка 5 з 5">★★★★★</div><blockquote>«Я б поставив 100, але можна тільки 5)»</blockquote><figcaption>Відгук на ТОП-20 · 15.07.2025</figcaption></figure><figure class="rev"><div class="stars" aria-label="Оцінка 5 з 5">★★★★★</div><blockquote>«Невероятні послуги,файні адміністратори ставлю вподобайку!!»</blockquote><figcaption>Відгук на ТОП-20 · 15.07.2025</figcaption></figure><figure class="rev"><div class="stars" aria-label="Оцінка 5 з 5">★★★★★</div><blockquote>«Чудове місце для проведення часу»</blockquote><figcaption>Відгук на ТОП-20 · 15.07.2025</figcaption></figure><figure class="rev"><div class="stars" aria-label="Оцінка 5 з 5">★★★★★</div><blockquote>«гарне місце , рекомендую відвідати це місце»</blockquote><figcaption>Відгук на ТОП-20 · 01.07.2025</figcaption></figure></div>
+  
+ </div>
+</section>
+<section id="faq" style="padding-top:0">
+ <div class="in split" style="align-items:start">
+  <div><div class="eyebrow">Питання</div><h2>Часті питання</h2></div>
+  <div><details open><summary>Скільки коштує година гри?</summary><p>ПК — <span class="fill">___ грн/год</span>, PlayStation 5 — <span class="fill">___ грн/год</span>. Є нічний пакет — <span class="fill">ціна</span>.</p></details><details><summary>Ви справді працюєте цілодобово?</summary><p>Так, клуб відкритий 24/7. Можна прийти після роботи або засидітися з друзями на всю ніч.</p></details><details><summary>Чи можна забронювати місце заздалегідь?</summary><p>Так, через форму на сайті або за телефоном. Заброньоване місце закріплюється саме за тобою.</p></details><details><summary>Як потрапити на турнір?</summary><p>Стеж за анонсами в Instagram @tanos_cyberclub або запитай адміністратора. Розклад турнірів — <span class="fill">додамо</span>.</p></details><details><summary>З якого віку можна грати?</summary><p><span class="fill">вкажіть ваші правила щодо віку</span>.</p></details></div>
+ </div>
+</section>
+<section id="contacts" class="contact">
+ <div class="in split" style="align-items:start">
+  <div>
+   <div class="eyebrow">Контакти</div>
+   <h2>Приходь грати</h2>
+   <p class="sub" style="margin-top:12px">Самий центр міста, бульвар Шевченка, 20. Залиш номер — адміністратор передзвонить і підтвердить бронь.</p>
+   <div class="cinfo">
+    <div><small>Телефон</small><a href="tel:+380669796397">066 979 63 97</a></div>
+    <div><small>Адреса</small><a href="https://www.google.com/maps/search/?api=1&query=%D0%9A%D1%96%D0%B1%D0%B5%D1%80%D0%BA%D0%BB%D1%83%D0%B1%20Tanos%20%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D1%96%D0%B6%D0%B6%D1%8F%20%D0%B1%D1%83%D0%BB%D1%8C%D0%B2%D0%B0%D1%80%20%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%B0%2020" target="_blank" rel="noopener">бульвар Шевченка, 20, Запоріжжя</a></div>
+    <div><small>Графік</small><span>Цілодобово, без вихідних</span></div>
+    <div><small>Instagram</small><a href="https://www.instagram.com/tanos_cyberclub/" target="_blank" rel="noopener">@tanos_cyberclub</a></div>
+   </div>
+  </div>
+  <form class="f" novalidate>
+   <label>Ім'я<input name="name" id="name" autocomplete="name" placeholder="Як до вас звертатися"></label>
+   <label>Телефон<input name="phone" id="phone" type="tel" autocomplete="tel" placeholder="+38 0__ ___ __ __"></label>
+   <label class="full">Що цікавить<select name="topic" id="topic"><option>Бронювання ПК</option><option>PlayStation</option><option>VR</option><option>Турнір</option></select></label>
+   <label class="full">Коментар<textarea name="msg" id="msg" placeholder="Дата, час, скільки вас буде"></textarea></label>
+   <div class="full"><button class="btn" type="submit">Надіслати</button></div>
+   <div class="ok" hidden>Дякуємо! Це демо-версія, тож заявка нікуди не надсилається. На робочому сайті вона одразу прийде вам у Telegram.</div>
+  </form>
+ </div>
+</section>
+</main>
+<footer><div class="in"><span>© 2026 Кіберклуб Tanos · кіберклуб, Запоріжжя</span><span>Демо-концепт сайту</span></div></footer>
+<div class="mbar"><a class="btn alt" href="tel:+380669796397">Подзвонити</a><a class="btn" href="#contacts">Забронювати</a></div>
+<script>
+
+document.querySelectorAll('form.f').forEach(function(f){f.addEventListener('submit',function(e){
+ e.preventDefault();
+ var n=f.querySelector('[name=name]'),p=f.querySelector('[name=phone]');
+ if(n&&!n.value.trim()){n.setCustomValidity("Вкажіть ім'я");n.reportValidity();n.setCustomValidity('');return}
+ if(p&&p.value.replace(/\D/g,'').length<10){p.setCustomValidity('Вкажіть номер телефону повністю');p.reportValidity();p.setCustomValidity('');return}
+ f.querySelector('.ok').hidden=false;
+});});
+
+
+(function(){
+ var f=document.getElementById('bookf'),d=document.getElementById('bdate');
+ var t=new Date();d.value=t.toISOString().slice(0,10);d.min=d.value;
+ function sum(){var dt=d.value?d.value.split('-').reverse().join('.'):'—';
+  document.getElementById('bsum').innerHTML='Твоя бронь:<b>'+f.zone.value+' · '+f.ppl.value+(f.ppl.value=='1'?' гравець':(['2','3','4'].indexOf(f.ppl.value)>=0?' гравці':' гравців'))+'</b>'+dt+' о '+(f.btime.value||'—')+', '+f.dur.value.toLowerCase()}
+ ['zone','ppl','bdate','btime','dur'].forEach(function(id){document.getElementById(id).addEventListener('input',sum)});sum();
+ f.addEventListener('submit',function(e){e.preventDefault();var p=document.getElementById('bphone');
+  if(p.value.replace(/\D/g,'').length<10){p.setCustomValidity('Вкажіть номер телефону повністю');p.reportValidity();p.setCustomValidity('');return}
+  document.getElementById('bok').hidden=false});
+})();
+
+</script>
+</body>
+</html>
