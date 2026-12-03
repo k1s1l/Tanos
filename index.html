@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tektur:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="preload" as="image" href="img/02.jpg">
+
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "EntertainmentBusiness", "name": "Кіберклуб Tanos", "telephone": "+380669796397", "address": {"@type": "PostalAddress", "streetAddress": "бульвар Шевченка, 20", "addressLocality": "Запоріжжя", "addressCountry": "UA"}, "image": "https://k1s1l.github.io/Tanos/img/og.jpg", "url": "https://k1s1l.github.io/Tanos/", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": 94}}</script>
 <style>
 /* Layout: night cyberclub — the club's own purple and stencil yellow on near-black, booking with live price as the hook */
@@ -149,6 +149,64 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  footer{padding-bottom:96px}
 }
 
+
+.pcwrap{position:relative;min-width:0}
+.pcwrap::before{content:"";position:absolute;inset:8% 4% 10%;background:radial-gradient(closest-side,rgba(124,58,237,.35),transparent);filter:blur(10px);z-index:0}
+.pc{position:relative;z-index:1;width:100%;height:auto;display:block;overflow:visible}
+.pc .ln{fill:none;stroke:#b794ff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;filter:url(#glow)}
+.pc .ln.dim{stroke:#5b3a96;stroke-width:1.4;filter:none}
+.pc .ln.case{stroke:#d6c2ff;stroke-width:2.6}
+.pc .desk{stroke:#3a2a58;filter:none}
+.pc .draw{stroke-dasharray:1;stroke-dashoffset:1}
+.pc.go .draw{animation:pcDraw .8s ease forwards;animation-delay:var(--d,0s)}
+@keyframes pcDraw{to{stroke-dashoffset:0}}
+.pc .part{opacity:0}
+.pc.go .part{animation:pcIn .55s cubic-bezier(.2,.9,.25,1.15) forwards;animation-delay:var(--d,0s)}
+@keyframes pcIn{from{opacity:0;translate:var(--tx,0px) var(--ty,-24px)}to{opacity:1;translate:0 0}}
+.pc .mobo{fill:#1a1030;stroke:#6d4bb0;stroke-width:1.5}
+.pc .trace{stroke:#3f2a6b;stroke-width:1.5}
+.pc .gpu{fill:#120b20;stroke:#ffd21f;stroke-width:1.8}
+.pc .gpulbl{font:800 11px "Tektur",sans-serif;fill:#ffd21f;text-anchor:middle;letter-spacing:.06em}
+.pc .psu{fill:#120b20;stroke:#6d4bb0;stroke-width:1.5}
+.pc .fan .blades{fill:rgba(183,148,255,.55);transform-box:fill-box;transform-origin:center}
+.pc .fan .hub{fill:#0e0a16;stroke:#b794ff;stroke-width:1.2}
+.pc .fan .ln{stroke-width:1.5;filter:none}
+.pc.go .fan .blades{animation:pcSpin .55s linear infinite;animation-delay:var(--s,2s)}
+@keyframes pcSpin{to{rotate:360deg}}
+.pc .rgb{stroke:#a855f7;filter:url(#glow)}
+.pc .rgb-fill{fill:#a855f7}
+.pc.go .rgb{animation:pcRgb 3s linear infinite 2.1s}
+.pc.go .rgb-fill{animation:pcRgbF 3s linear infinite 2.1s}
+@keyframes pcRgb{0%,100%{stroke:#a855f7}33%{stroke:#ffd21f}66%{stroke:#22d3ee}}
+@keyframes pcRgbF{0%,100%{fill:#a855f7}33%{fill:#ffd21f}66%{fill:#22d3ee}}
+.pc .scr,.pc .logo-t,.pc .ready,.pc .chip{opacity:0}
+.pc.go .scr{animation:pcOn .5s steps(4,end) forwards 2.85s}
+@keyframes pcOn{0%{opacity:0}25%{opacity:.7}50%{opacity:.1}75%{opacity:.9}100%{opacity:1}}
+.pc .lg{font:800 64px "Tektur","Russo One",sans-serif;fill:#ffd21f;text-anchor:middle;letter-spacing:.04em}
+.pc .lg.gl1{fill:#22d3ee;opacity:0}.pc .lg.gl2{fill:#ff3d81;opacity:0}
+.pc .sub{font:700 17px "Tektur",sans-serif;fill:#f4f0fa;text-anchor:middle;letter-spacing:.32em}
+.pc.go .logo-t{animation:pcShow .01s forwards 3.1s}
+.pc.go .gl1{animation:pcG1 .5s steps(5,end) 3.1s}
+.pc.go .gl2{animation:pcG2 .5s steps(5,end) 3.1s}
+@keyframes pcShow{to{opacity:1}}
+@keyframes pcG1{0%{opacity:.9;translate:-7px 2px}40%{opacity:.9;translate:5px -3px}80%{opacity:.7;translate:-3px 0}100%{opacity:0;translate:0 0}}
+@keyframes pcG2{0%{opacity:.9;translate:6px -2px}40%{opacity:.9;translate:-5px 3px}80%{opacity:.7;translate:3px 1px}100%{opacity:0;translate:0 0}}
+.pc .ready{font:600 13px ui-monospace,Menlo,Consolas,monospace;fill:#c4b5fd;text-anchor:middle;letter-spacing:.18em}
+.pc.go .ready{animation:pcShow .01s forwards 3.55s}
+.pc.go .cur{animation:pcBlink 1s steps(1) infinite 3.55s}
+@keyframes pcBlink{50%{opacity:0}}
+.pc .chip rect{fill:#1b0e30;stroke:#ffd21f;stroke-width:1.4}
+.pc .chip text{font:700 13px "Tektur",sans-serif;fill:#ffd21f;text-anchor:middle;letter-spacing:.04em}
+.pc.go .chip{animation:pcIn .45s cubic-bezier(.2,.9,.25,1.15) forwards;animation-delay:var(--d)}
+.replay{position:relative;z-index:1;display:block;margin:6px auto 0;background:none;border:1px solid var(--line);color:var(--muted);font:600 .82rem var(--body);border-radius:999px;padding:7px 14px;cursor:pointer}
+.replay:hover{color:var(--accent);border-color:var(--accent)}
+@media (max-width:900px){.pcwrap{order:-1;max-width:460px;margin:0 auto -6px;width:100%}.replay{margin-top:0}}
+@media (prefers-reduced-motion:reduce){
+ .pc .draw{stroke-dashoffset:0}
+ .pc .part,.pc .scr,.pc .logo-t,.pc .ready,.pc .chip{opacity:1}
+ .pc.go *{animation:none!important}
+ .replay{display:none}
+}
 :root{color-scheme:dark}
 .band{background:radial-gradient(120% 140% at 0% 0%,#3b1470 0%,#1b0e30 55%,#0e0a16 100%)}
 .hero{background:radial-gradient(70% 90% at 100% 0%,rgba(124,58,237,.28),transparent 70%)}
@@ -200,7 +258,71 @@ input[type=date],input[type=time]{color-scheme:dark}
    <div class="cta"><a class="btn" href="#contacts">Забронювати місце</a><a class="btn alt" href="tel:+380669796397">Подзвонити</a></div>
    <div class="facts"><div><b>від 90 ₴</b>година гри на ПК</div><div><b>24/7</b>працюємо цілодобово</div><div><b>4.9★</b>94 відгуки на ТОП-20</div></div>
   </div>
-  <div class="visual v3"><img src="img/02.jpg" width="619" height="1100" alt="Гравці в залі кіберклубу Tanos"><img src="img/00.jpg" width="1024" height="1024" alt="Логотип кіберклубу Tanos" loading="lazy"><img src="img/01.jpg" width="619" height="1100" alt="Ігровий ПК з підсвіткою в клубі Tanos" loading="lazy"></div>
+  <div class="pcwrap">
+<svg class="pc go" id="pcsvg" viewBox="0 0 640 500" role="img" aria-labelledby="pcTitle">
+ <title id="pcTitle">Ігровий компʼютер збирається, і на моніторі зʼявляється логотип TANOS</title>
+ <defs>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="scrbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a1a8a"/><stop offset="1" stop-color="#140a24"/></linearGradient>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="rgba(255,255,255,.035)"/></pattern>
+  <clipPath id="scrclip"><rect x="262" y="82" width="346" height="206" rx="4"/></clipPath>
+ </defs>
+
+ <line class="draw ln desk" x1="14" y1="470" x2="626" y2="470" pathLength="1" style="--d:0s"/>
+
+ <!-- корпус -->
+ <rect class="draw ln case" x="30" y="140" width="200" height="325" rx="12" pathLength="1" style="--d:.1s"/>
+ <rect class="draw ln dim" x="42" y="152" width="176" height="301" rx="7" pathLength="1" style="--d:.35s"/>
+ <line class="draw ln dim" x1="88" y1="392" x2="218" y2="392" pathLength="1" style="--d:.5s"/>
+
+ <!-- материнська плата -->
+ <g class="part" style="--d:.7s;--tx:26px;--ty:0px"><rect class="mobo" x="96" y="160" width="112" height="170" rx="4"/>
+  <path class="trace" d="M104 300 H150 V250 M104 312 H170 V300 M196 320 V240" fill="none"/></g>
+
+ <!-- процесор з кулером -->
+ <g class="part fan" style="--d:1.0s;--ty:-18px" transform="translate(140 208)"><g class="pp"><circle class="rgb" r="23" fill="none" stroke-width="3"/><g class="blades" style="--s:2.1s"><circle r="18.9" fill="none" stroke="none"/><path d="M0,0 C10.4,-2.8 10.4,-16.0 0,-18.9 C-3.8,-11.3 -2.3,-4.7 0,0Z" transform="rotate(0)"/><path d="M0,0 C10.4,-2.8 10.4,-16.0 0,-18.9 C-3.8,-11.3 -2.3,-4.7 0,0Z" transform="rotate(72)"/><path d="M0,0 C10.4,-2.8 10.4,-16.0 0,-18.9 C-3.8,-11.3 -2.3,-4.7 0,0Z" transform="rotate(144)"/><path d="M0,0 C10.4,-2.8 10.4,-16.0 0,-18.9 C-3.8,-11.3 -2.3,-4.7 0,0Z" transform="rotate(216)"/><path d="M0,0 C10.4,-2.8 10.4,-16.0 0,-18.9 C-3.8,-11.3 -2.3,-4.7 0,0Z" transform="rotate(288)"/></g><circle r="5.1" class="hub"/></g></g>
+ <!-- памʼять -->
+ <g class="part" style="--d:1.2s;--ty:-30px"><rect class="ram rgb-fill" x="182" y="176" width="4" height="54" rx="1"/><rect class="ram rgb-fill" x="189" y="176" width="4" height="54" rx="1"/><rect class="ram rgb-fill" x="196" y="176" width="4" height="54" rx="1"/><rect class="ram rgb-fill" x="203" y="176" width="4" height="54" rx="1"/></g>
+
+ <!-- відеокарта -->
+ <g class="part" style="--d:1.45s;--tx:60px;--ty:0px">
+  <rect class="gpu" x="90" y="252" width="126" height="38" rx="5"/>
+  <rect class="rgb-fill" x="94" y="286" width="118" height="2.5" rx="1"/>
+  <text class="gpulbl" x="190" y="276">RTX</text>
+ </g>
+ <g class="part fan" style="--d:1.6s;--ty:-18px" transform="translate(116 271)"><g class="pp"><circle r="13" fill="none" class="ln"/><g class="blades" style="--s:2.15s"><circle r="10.7" fill="none" stroke="none"/><path d="M0,0 C5.9,-1.6 5.9,-9.1 0,-10.7 C-2.1,-6.4 -1.3,-2.7 0,0Z" transform="rotate(0)"/><path d="M0,0 C5.9,-1.6 5.9,-9.1 0,-10.7 C-2.1,-6.4 -1.3,-2.7 0,0Z" transform="rotate(72)"/><path d="M0,0 C5.9,-1.6 5.9,-9.1 0,-10.7 C-2.1,-6.4 -1.3,-2.7 0,0Z" transform="rotate(144)"/><path d="M0,0 C5.9,-1.6 5.9,-9.1 0,-10.7 C-2.1,-6.4 -1.3,-2.7 0,0Z" transform="rotate(216)"/><path d="M0,0 C5.9,-1.6 5.9,-9.1 0,-10.7 C-2.1,-6.4 -1.3,-2.7 0,0Z" transform="rotate(288)"/></g><circle r="2.9" class="hub"/></g></g>
+ <g class="part fan" style="--d:1.65s;--ty:-18px" transform="translate(150 271)"><g class="pp"><circle r="13" fill="none" class="ln"/><g class="blades" style="--s:2.15s"><circle r="10.7" fill="none" stroke="none"/><path d="M0,0 C5.9,-1.6 5.9,-9.1 0,-10.7 C-2.1,-6.4 -1.3,-2.7 0,0Z" transform="rotate(0)"/><path d="M0,0 C5.9,-1.6 5.9,-9.1 0,-10.7 C-2.1,-6.4 -1.3,-2.7 0,0Z" transform="rotate(72)"/><path d="M0,0 C5.9,-1.6 5.9,-9.1 0,-10.7 C-2.1,-6.4 -1.3,-2.7 0,0Z" transform="rotate(144)"/><path d="M0,0 C5.9,-1.6 5.9,-9.1 0,-10.7 C-2.1,-6.4 -1.3,-2.7 0,0Z" transform="rotate(216)"/><path d="M0,0 C5.9,-1.6 5.9,-9.1 0,-10.7 C-2.1,-6.4 -1.3,-2.7 0,0Z" transform="rotate(288)"/></g><circle r="2.9" class="hub"/></g></g>
+
+ <!-- блок живлення -->
+ <g class="part" style="--d:1.55s;--ty:30px"><rect class="psu" x="92" y="402" width="124" height="46" rx="4"/>
+  <path class="ln dim" d="M104 414 H150 M104 424 H150 M104 434 H150" fill="none"/></g>
+
+ <!-- передні вентилятори -->
+ <g class="part fan" style="--d:1.75s;--ty:-18px" transform="translate(64 205)"><g class="pp"><circle class="rgb" r="21" fill="none" stroke-width="3"/><g class="blades" style="--s:2.1s"><circle r="17.2" fill="none" stroke="none"/><path d="M0,0 C9.5,-2.6 9.5,-14.6 0,-17.2 C-3.4,-10.3 -2.1,-4.3 0,0Z" transform="rotate(0)"/><path d="M0,0 C9.5,-2.6 9.5,-14.6 0,-17.2 C-3.4,-10.3 -2.1,-4.3 0,0Z" transform="rotate(72)"/><path d="M0,0 C9.5,-2.6 9.5,-14.6 0,-17.2 C-3.4,-10.3 -2.1,-4.3 0,0Z" transform="rotate(144)"/><path d="M0,0 C9.5,-2.6 9.5,-14.6 0,-17.2 C-3.4,-10.3 -2.1,-4.3 0,0Z" transform="rotate(216)"/><path d="M0,0 C9.5,-2.6 9.5,-14.6 0,-17.2 C-3.4,-10.3 -2.1,-4.3 0,0Z" transform="rotate(288)"/></g><circle r="4.6" class="hub"/></g></g><g class="part fan" style="--d:1.87s;--ty:-18px" transform="translate(64 265)"><g class="pp"><circle class="rgb" r="21" fill="none" stroke-width="3"/><g class="blades" style="--s:2.1s"><circle r="17.2" fill="none" stroke="none"/><path d="M0,0 C9.5,-2.6 9.5,-14.6 0,-17.2 C-3.4,-10.3 -2.1,-4.3 0,0Z" transform="rotate(0)"/><path d="M0,0 C9.5,-2.6 9.5,-14.6 0,-17.2 C-3.4,-10.3 -2.1,-4.3 0,0Z" transform="rotate(72)"/><path d="M0,0 C9.5,-2.6 9.5,-14.6 0,-17.2 C-3.4,-10.3 -2.1,-4.3 0,0Z" transform="rotate(144)"/><path d="M0,0 C9.5,-2.6 9.5,-14.6 0,-17.2 C-3.4,-10.3 -2.1,-4.3 0,0Z" transform="rotate(216)"/><path d="M0,0 C9.5,-2.6 9.5,-14.6 0,-17.2 C-3.4,-10.3 -2.1,-4.3 0,0Z" transform="rotate(288)"/></g><circle r="4.6" class="hub"/></g></g><g class="part fan" style="--d:1.99s;--ty:-18px" transform="translate(64 325)"><g class="pp"><circle class="rgb" r="21" fill="none" stroke-width="3"/><g class="blades" style="--s:2.1s"><circle r="17.2" fill="none" stroke="none"/><path d="M0,0 C9.5,-2.6 9.5,-14.6 0,-17.2 C-3.4,-10.3 -2.1,-4.3 0,0Z" transform="rotate(0)"/><path d="M0,0 C9.5,-2.6 9.5,-14.6 0,-17.2 C-3.4,-10.3 -2.1,-4.3 0,0Z" transform="rotate(72)"/><path d="M0,0 C9.5,-2.6 9.5,-14.6 0,-17.2 C-3.4,-10.3 -2.1,-4.3 0,0Z" transform="rotate(144)"/><path d="M0,0 C9.5,-2.6 9.5,-14.6 0,-17.2 C-3.4,-10.3 -2.1,-4.3 0,0Z" transform="rotate(216)"/><path d="M0,0 C9.5,-2.6 9.5,-14.6 0,-17.2 C-3.4,-10.3 -2.1,-4.3 0,0Z" transform="rotate(288)"/></g><circle r="4.6" class="hub"/></g></g>
+
+ <!-- монітор -->
+ <rect class="draw ln" x="250" y="70" width="370" height="230" rx="14" pathLength="1" style="--d:2.2s"/>
+ <path class="draw ln" d="M425 300 V452 M445 300 V452" pathLength="1" style="--d:2.45s"/>
+ <rect class="draw ln" x="372" y="452" width="126" height="12" rx="6" pathLength="1" style="--d:2.5s"/>
+ <g class="scr" clip-path="url(#scrclip)">
+  <rect x="262" y="82" width="346" height="206" fill="url(#scrbg)"/>
+  <rect x="262" y="82" width="346" height="206" fill="url(#scan)"/>
+  <g class="logo-t">
+   <text class="lg gl1" x="435" y="182">TANOS</text>
+   <text class="lg gl2" x="435" y="182">TANOS</text>
+   <text class="lg" x="435" y="182">TANOS</text>
+   <text class="sub" x="435" y="212">КІБЕРКЛУБ</text>
+  </g>
+  <text class="ready" x="435" y="256">SYSTEM READY<tspan class="cur">_</tspan></text>
+ </g>
+
+ <!-- характеристики -->
+ <g class="chip" style="--d:3.7s"><rect x="256" y="370" width="118" height="30" rx="15"/><text x="315" y="390">RTX 5060</text></g>
+ <g class="chip" style="--d:3.85s"><rect x="458" y="370" width="76" height="30" rx="15"/><text x="496" y="390">240 Гц</text></g>
+ <g class="chip" style="--d:4s"><rect x="544" y="370" width="76" height="30" rx="15"/><text x="582" y="390">24/7</text></g>
+</svg>
+<button type="button" class="replay" id="pcreplay" aria-label="Зібрати компʼютер ще раз">↻ Зібрати ще раз</button>
+</div>
  </div>
 </section>
 <section id="book" class="band">
@@ -336,6 +458,15 @@ var SITE_FORMS=(function(){
  return {send:send,phoneOk:phoneOk};
 })();
 
+
+(function(){var s=document.getElementById('pcsvg'),b=document.getElementById('pcreplay');if(!s||!b)return;
+ function play(){s.classList.remove('go');void s.getBoundingClientRect();s.classList.add('go')}
+ b.addEventListener('click',play);
+ // якщо компʼютер поза екраном — запускаємо збірку, коли він зʼявиться
+ if('IntersectionObserver' in window){var r=s.getBoundingClientRect();
+  if(r.top>innerHeight||r.bottom<0){s.classList.remove('go');
+   var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){s.classList.add('go');io.disconnect()}},{threshold:.35});io.observe(s)}}
+})();
 
 (function(){
  var PR={"pc": {"1": [90, 100], "3": [240, 270], "5": [370, 400], "night": [350, 400]}, "vip": {"1": [120, 130], "3": [300, 330], "5": [500, 550], "night": [500, 550]}, "ps4": {"1": [150, 150], "3": [350, 350], "5": [500, 500], "night": [400, 450]}, "ps5": {"1": [180, 180], "3": [460, 460], "5": [650, 650], "night": [550, 650]}, "lounge3": {"1": [220, 220], "3": [600, 600], "5": [850, 850], "night": [700, 850]}, "lounge6": {"1": [300, 300], "3": [750, 750], "5": [1100, 1100], "night": [1000, 1200]}};
