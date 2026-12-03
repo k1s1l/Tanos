@@ -137,6 +137,8 @@ details p{margin:10px 0 0;color:var(--ink-2)}
 form.f{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 form.f .full{grid-column:1/-1}
 @media (max-width:520px){form.f{grid-template-columns:1fr}}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.btn:disabled{opacity:.6;cursor:wait}
 .ok{grid-column:1/-1;background:var(--fill-bg);color:var(--ink);border-radius:var(--r-sm);padding:14px 16px;font-weight:600}
 footer{padding-block:28px;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line)}
 footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -212,6 +214,7 @@ input[type=date],input[type=time]{color-scheme:dark}
     <label>Телефон<input id="bphone" type="tel" autocomplete="tel" placeholder="+38 0__ ___ __ __"></label>
    </div>
    <div class="result" id="bsum"></div>
+   <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
    <button class="btn" type="submit">Забронювати</button>
    <p class="note" id="bok" hidden>Це демо-версія: бронь нікуди не надсилається. На робочому сайті вона одразу прийде адміністратору в Telegram.</p>
   </form>
@@ -272,6 +275,7 @@ input[type=date],input[type=time]{color-scheme:dark}
    <label>Телефон<input name="phone" id="phone" type="tel" autocomplete="tel" placeholder="+38 0__ ___ __ __"></label>
    <label class="full">Що цікавить<select name="topic" id="topic"><option>Бронювання ПК</option><option>PlayStation</option><option>VR</option><option>Турнір</option></select></label>
    <label class="full">Коментар<textarea name="msg" id="msg" placeholder="Дата, час, скільки вас буде"></textarea></label>
+   <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
    <div class="full"><button class="btn" type="submit">Надіслати</button></div>
    <div class="ok" hidden>Дякуємо! Це демо-версія, тож заявка нікуди не надсилається. На робочому сайті вона одразу прийде вам у Telegram.</div>
   </form>
@@ -281,14 +285,34 @@ input[type=date],input[type=time]{color-scheme:dark}
 <footer><div class="in"><span>© 2026 Кіберклуб Tanos · кіберклуб, Запоріжжя</span><span>Демо-концепт сайту</span></div></footer>
 <div class="mbar"><a class="btn alt" href="tel:+380669796397">Подзвонити</a><a class="btn" href="#contacts">Забронювати</a></div>
 <script>
+var FORM_URL='';
+var OK_TEXT='Дякуємо! Заявку отримано — ми звʼяжемося з вами найближчим часом.';
+var PHONE_TEXT="066 979 63 97";
 
-document.querySelectorAll('form.f').forEach(function(f){f.addEventListener('submit',function(e){
- e.preventDefault();
- var n=f.querySelector('[name=name]'),p=f.querySelector('[name=phone]');
- if(n&&!n.value.trim()){n.setCustomValidity("Вкажіть ім'я");n.reportValidity();n.setCustomValidity('');return}
- if(p&&p.value.replace(/\D/g,'').length<10){p.setCustomValidity('Вкажіть номер телефону повністю');p.reportValidity();p.setCustomValidity('');return}
- f.querySelector('.ok').hidden=false;
-});});
+var SITE_FORMS=(function(){
+ var DEMO='Дякуємо! Це демо-версія, тож заявка нікуди не надсилається. На робочому сайті вона одразу прийде вам у Telegram.';
+ function send(form,data,okEl,okText){
+  var btn=form.querySelector('button[type=submit]');
+  var hp=form.querySelector('[name=website]');data.website=hp?hp.value:'';
+  if(!FORM_URL){okEl.textContent=DEMO;okEl.hidden=false;return}
+  data.page=location.href;
+  var label=btn.textContent;btn.disabled=true;btn.textContent='Надсилаємо…';
+  fetch(FORM_URL,{method:'POST',body:JSON.stringify(data)})
+   .then(function(r){return r.json()})
+   .then(function(j){if(!j.ok)throw j;okEl.textContent=okText||OK_TEXT;okEl.hidden=false;form.reset();form.dispatchEvent(new Event('input'))})
+   .catch(function(){okEl.textContent='Не вдалося надіслати заявку. Зателефонуйте нам: '+PHONE_TEXT;okEl.hidden=false})
+   .then(function(){btn.disabled=false;btn.textContent=label});
+ }
+ function phoneOk(p){if(p.value.replace(/\D/g,'').length<10){p.setCustomValidity('Вкажіть номер телефону повністю');p.reportValidity();p.setCustomValidity('');return false}return true}
+ document.querySelectorAll('form.f').forEach(function(f){f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=f.querySelector('[name=name]'),p=f.querySelector('[name=phone]');
+  if(n&&!n.value.trim()){n.setCustomValidity("Вкажіть ім'я");n.reportValidity();n.setCustomValidity('');return}
+  if(p&&!phoneOk(p))return;
+  send(f,{type:'request',name:n.value.trim(),phone:p.value.trim(),topic:f.querySelector('[name=topic]').value,message:f.querySelector('[name=msg]').value.trim()},f.querySelector('.ok'));
+ });});
+ return {send:send,phoneOk:phoneOk};
+})();
 
 
 (function(){
@@ -297,9 +321,14 @@ document.querySelectorAll('form.f').forEach(function(f){f.addEventListener('subm
  function sum(){var dt=d.value?d.value.split('-').reverse().join('.'):'—';
   document.getElementById('bsum').innerHTML='Твоя бронь:<b>'+f.zone.value+' · '+f.ppl.value+(f.ppl.value=='1'?' гравець':(['2','3','4'].indexOf(f.ppl.value)>=0?' гравці':' гравців'))+'</b>'+dt+' о '+(f.btime.value||'—')+', '+f.dur.value.toLowerCase()}
  ['zone','ppl','bdate','btime','dur'].forEach(function(id){document.getElementById(id).addEventListener('input',sum)});sum();
+ var DAYS=['неділя','понеділок','вівторок','середа','четвер','пʼятниця','субота'];
  f.addEventListener('submit',function(e){e.preventDefault();var p=document.getElementById('bphone');
-  if(p.value.replace(/\D/g,'').length<10){p.setCustomValidity('Вкажіть номер телефону повністю');p.reportValidity();p.setCustomValidity('');return}
-  document.getElementById('bok').hidden=false});
+  if(!SITE_FORMS.phoneOk(p))return;
+  var dd=d.value?new Date(d.value+'T12:00'):null;
+  SITE_FORMS.send(f,{type:'booking',zone:f.zone.value,players:f.ppl.value,
+   date:dd?DAYS[dd.getDay()]+', '+d.value.split('-').reverse().join('.'):'',time:f.btime.value,duration:f.dur.value,phone:p.value.trim()},document.getElementById('bok'),'Бронь отримано! Адміністратор звʼяжеться з вами, щоб підтвердити місце.');
+ });
+ f.addEventListener('input',function(){if(!d.value){d.value=new Date().toISOString().slice(0,10)}sum()});
 })();
 
 </script>
