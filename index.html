@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tanos — кіберклуб у центрі Запоріжжя, 24/7</title>
-<meta name="description" content="21 потужний ПК, PlayStation 4 і 5, VR. Цілодобово на бульварі Шевченка, 20. Турніри з CS, Dota 2 і FIFA, кухня. Бронюй місце онлайн.">
+<meta name="description" content="PC Zone з RTX 4060, VIP Zone з RTX 5060, PlayStation 4 і 5, Lounge Zone для компанії. Цілодобово на бульварі Шевченка, 20. Гра від 90 грн/год.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Tanos — кіберклуб у центрі Запоріжжя, 24/7">
-<meta property="og:description" content="21 потужний ПК, PlayStation 4 і 5, VR. Цілодобово на бульварі Шевченка, 20. Турніри з CS, Dota 2 і FIFA, кухня. Бронюй місце онлайн.">
+<meta property="og:description" content="PC Zone з RTX 4060, VIP Zone з RTX 5060, PlayStation 4 і 5, Lounge Zone для компанії. Цілодобово на бульварі Шевченка, 20. Гра від 90 грн/год.">
 <meta property="og:image" content="https://k1s1l.github.io/Tanos/img/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="https://k1s1l.github.io/Tanos/">
@@ -21,7 +21,7 @@
 <link rel="preload" as="image" href="img/02.jpg">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "EntertainmentBusiness", "name": "Кіберклуб Tanos", "telephone": "+380669796397", "address": {"@type": "PostalAddress", "streetAddress": "бульвар Шевченка, 20", "addressLocality": "Запоріжжя", "addressCountry": "UA"}, "image": "https://k1s1l.github.io/Tanos/img/og.jpg", "url": "https://k1s1l.github.io/Tanos/", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": 94}}</script>
 <style>
-/* Layout: night cyberclub — the club's own purple and stencil yellow on near-black, booking form as the hook */
+/* Layout: night cyberclub — the club's own purple and stencil yellow on near-black, booking with live price as the hook */
 :root{--bg:#0e0a16;--surface:#171122;--field:#211932;--ink:#f4f0fa;--ink-2:#d3c9e2;--muted:#a093b4;--line:#2e2442;--accent:#ffd21f;--accent-ink:#140d1d;--accent-text:#ffd21f;--accent-on-dark:#ffd21f;--dark:#1b0e30;--on-dark:#ffffff;--on-dark-muted:#c9b9e0;--header-bg:rgba(14,10,22,.9);--fill-bg:#3d3206;--fill-ink:#ffe27a;--star:#ffd21f;--r:14px;--r-sm:8px;--r-btn:8px;--display:"Tektur","Russo One","Arial Black",sans-serif;--body:"Inter",system-ui,sans-serif;--h-weight:800;--h3-weight:700;--h-ls:0.01em;--h-case:uppercase;--logo-weight:800;--logo-ls:0.04em;--logo-case:uppercase;color-scheme:light}
 
 *{box-sizing:border-box}
@@ -157,11 +157,27 @@ h1{font-size:clamp(1.7rem,3.7vw,2.9rem);overflow-wrap:anywhere}
 .btn.alt{box-shadow:inset 0 0 0 1.5px var(--ink)}
 .card{background:linear-gradient(180deg,#1c1529,#151020)}
 .card .n{color:var(--accent)}
-.prices .card h3{font-family:var(--display);text-transform:uppercase;font-size:1.15rem}
-.prices .pr{margin-top:auto;padding-top:10px;font:800 1.1rem var(--display)}
+.card .price{color:var(--accent);font-weight:700}
 .visual.v3 img:nth-child(2){object-fit:contain;background:#2a0f4a}
 .rev{background:#171122}
 input[type=date],input[type=time]{color-scheme:dark}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tabs button{font:700 .95rem var(--display);text-transform:uppercase;letter-spacing:.03em;background:var(--surface);color:var(--ink-2);border:1px solid var(--line);border-radius:var(--r-btn);padding:11px 18px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.tbl table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;min-width:420px}
+.tbl th,.tbl td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line)}
+.tbl tr:last-child th,.tbl tr:last-child td{border-bottom:0}
+.tbl thead th{font:700 .8rem var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.tbl thead th small{display:block;font:600 .78rem var(--body);text-transform:none;letter-spacing:0;color:var(--accent);margin-top:3px}
+.tbl tbody th{font-weight:600;color:var(--ink-2)}
+.tbl tbody td{font:800 1.12rem var(--display);color:var(--accent);white-space:nowrap}
+.spec tbody td{font:500 .95rem var(--body);color:var(--ink);white-space:normal}
+.pane .note{margin-top:10px}
+.pass{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:linear-gradient(90deg,#3b1470,#1b0e30);border:1px solid #4c2a7a;border-radius:var(--r);padding:20px 22px}
+.pass b{display:block;font:800 1.15rem var(--display);text-transform:uppercase;color:var(--accent)}
+.pass span{color:var(--on-dark-muted);font-size:.94rem}
+.result small{display:block;color:var(--muted);font-size:.8rem;margin-top:4px}
 </style>
 </head>
 <body>
@@ -169,7 +185,7 @@ input[type=date],input[type=time]{color-scheme:dark}
 <header>
  <div class="in">
   <a class="logo" href="#top"><span class="mark" aria-hidden="true">T</span><span><b>Tanos</b><small>кіберклуб · 24/7 · Запоріжжя</small></span></a>
-  <nav aria-label="Розділи"><a href="#book">Бронювання</a><a href="#prices">Ціни</a><a href="#services">Що є в клубі</a><a href="#reviews">Відгуки</a><a href="#contacts">Контакти</a></nav>
+  <nav aria-label="Розділи"><a href="#book">Бронювання</a><a href="#prices">Ціни</a><a href="#pcs">Залізо</a><a href="#services">Зони</a><a href="#reviews">Відгуки</a><a href="#contacts">Контакти</a></nav>
   <a class="hphone" href="tel:+380669796397">066 979 63 97</a>
   <a class="btn" href="#contacts">Забронювати</a>
  </div>
@@ -180,9 +196,9 @@ input[type=date],input[type=time]{color-scheme:dark}
   <div>
    <div class="eyebrow">Кіберклуб · бульвар Шевченка, 20 · цілодобово</div>
    <h1>Найатмосферніший кіберклуб <em>твого міста</em></h1>
-   <p class="lead">21 потужний ПК, PlayStation 4 і 5, VR. Турніри з CS, Dota 2 і FIFA, кухня з їжею та напоями. Працюємо цілодобово в самому центрі Запоріжжя.</p>
+   <p class="lead">ПК з RTX 4060 і RTX 5060, PlayStation 4 і 5, Lounge Zone для великої компанії. Турніри з CS, Dota 2 і FIFA, їжа та напої. Працюємо цілодобово в самому центрі Запоріжжя.</p>
    <div class="cta"><a class="btn" href="#contacts">Забронювати місце</a><a class="btn alt" href="tel:+380669796397">Подзвонити</a></div>
-   <div class="facts"><div><b>21</b>потужний ігровий ПК</div><div><b>24/7</b>працюємо цілодобово</div><div><b>4.9★</b>94 відгуки на ТОП-20</div></div>
+   <div class="facts"><div><b>від 90 ₴</b>година гри на ПК</div><div><b>24/7</b>працюємо цілодобово</div><div><b>4.9★</b>94 відгуки на ТОП-20</div></div>
   </div>
   <div class="visual v3"><img src="img/02.jpg" width="619" height="1100" alt="Гравці в залі кіберклубу Tanos"><img src="img/00.jpg" width="1024" height="1024" alt="Логотип кіберклубу Tanos" loading="lazy"><img src="img/01.jpg" width="619" height="1100" alt="Ігровий ПК з підсвіткою в клубі Tanos" loading="lazy"></div>
  </div>
@@ -192,25 +208,25 @@ input[type=date],input[type=time]{color-scheme:dark}
   <div>
    <div class="eyebrow">Бронювання</div>
    <h2>Забронюй місце — і воно чекатиме саме на тебе</h2>
-   <p class="sub" style="margin-top:14px">Обери зону, дату й час. Адміністратор підтвердить бронь у Telegram, а місце буде закріплене за тобою.</p>
+   <p class="sub" style="margin-top:14px">Обери зону, дату й час — сайт одразу порахує вартість за прайсом клубу. Адміністратор підтвердить бронь, а місце буде закріплене за тобою.</p>
    <ol class="steps">
-    <li><div><b>Обери зону</b><span>ПК, PlayStation 5, PlayStation 4 або VR.</span></div></li>
-    <li><div><b>Дата, час і кількість гравців</b><span>Приходь сам або забронюй кілька місць поруч для команди.</span></div></li>
-    <li><div><b>Підтвердження</b><span>Отримаєш номер місця — і воно гарантовано буде вільне.</span></div></li>
+    <li><div><b>Обери зону</b><span>PC Zone, VIP Zone, PlayStation або Lounge Zone для компанії.</span></div></li>
+    <li><div><b>Дата, час і кількість гравців</b><span>Будні (Пн–Чт) і вихідні (Пт–Нд) мають різні тарифи — враховуємо автоматично.</span></div></li>
+    <li><div><b>Підтвердження</b><span>Адміністратор звʼяжеться з тобою і закріпить місця.</span></div></li>
    </ol>
   </div>
   <form class="tool" id="bookf" novalidate>
    <h3>Бронювання місця</h3>
    <div class="row">
-    <label>Зона<select id="zone"><option>ПК</option><option>PlayStation 5</option><option>PlayStation 4</option><option>VR</option></select></label>
-    <label>Гравців<select id="ppl"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></label>
+    <label>Зона<select id="zone"><option value="pc">PC Zone</option><option value="vip">VIP Zone</option><option value="ps5">PlayStation 5</option><option value="ps4">PlayStation 4</option><option value="lounge">Lounge Zone</option></select></label>
+    <label><span id="pplLabel">Гравців</span><select id="ppl"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
    </div>
    <div class="row">
     <label>Дата<input id="bdate" type="date"></label>
     <label>Час<input id="btime" type="time" value="19:00" step="1800"></label>
    </div>
    <div class="row">
-    <label>Тривалість<select id="dur"><option>1 година</option><option selected>2 години</option><option>3 години</option><option>5 годин</option><option>Ніч</option></select></label>
+    <label>Тривалість<select id="dur"><option value="1">1 година</option><option value="3" selected>3 години</option><option value="5">5 годин</option><option value="night">Кібер ніч, 22:00–8:00</option></select></label>
     <label>Телефон<input id="bphone" type="tel" autocomplete="tel" placeholder="+38 0__ ___ __ __"></label>
    </div>
    <div class="result" id="bsum"></div>
@@ -222,25 +238,31 @@ input[type=date],input[type=time]{color-scheme:dark}
 </section>
 <section id="prices" style="padding-bottom:0">
  <div class="in">
-  <div class="head"><div><div class="eyebrow">Ціни</div><h2>Скільки коштує грати</h2></div><p class="sub">Погодинна оплата та пакети. Ціни заповнимо разом з вами.</p></div>
-  <div class="grid prices">
-   <div class="card"><h3>ПК</h3><p>Потужні ігрові комп'ютери, крісла Hator.</p><div class="pr"><span class="fill">___ грн/год</span></div></div>
-   <div class="card"><h3>PlayStation 5</h3><p>FIFA та інші хіти для гри з друзями.</p><div class="pr"><span class="fill">___ грн/год</span></div></div>
-   <div class="card"><h3>PlayStation 4</h3><p>Для компанії друзів і турнірів.</p><div class="pr"><span class="fill">___ грн/год</span></div></div>
-   <div class="card"><h3>Нічний пакет</h3><p>Грай всю ніч за фіксовану ціну.</p><div class="pr"><span class="fill">___ грн</span></div></div>
+  <div class="head"><div><div class="eyebrow">Ціни</div><h2>Скільки коштує грати</h2></div><p class="sub">Будні — з понеділка по четвер, вихідні — з пʼятниці по неділю. Кібер ніч — 10 годин гри з 22:00 до 8:00.</p></div>
+  <div class="tabs" role="tablist" aria-label="Зони клубу"><button type="button" role="tab" id="t-pc" aria-controls="p-pc" aria-selected="true">PC Zone</button><button type="button" role="tab" id="t-vip" aria-controls="p-vip" aria-selected="false">VIP Zone</button><button type="button" role="tab" id="t-ps" aria-controls="p-ps" aria-selected="false">PlayStation</button><button type="button" role="tab" id="t-lounge" aria-controls="p-lounge" aria-selected="false">Lounge Zone</button></div>
+  <div class="pane" role="tabpanel" id="p-pc" aria-labelledby="t-pc"><div class="tbl"><table><thead><tr><th></th><th>Пн–Чт</th><th>Пт–Нд</th></tr></thead><tbody><tr><th scope="row">1 година</th><td>90 грн</td><td>100 грн</td></tr><tr><th scope="row">3 години</th><td>240 грн</td><td>270 грн</td></tr><tr><th scope="row">5 годин</th><td>370 грн</td><td>400 грн</td></tr><tr><th scope="row">Кібер ніч, 22:00–8:00</th><td>350 грн</td><td>400 грн</td></tr></tbody></table></div><p class="note">Ціна за один ПК. RTX 4060, монітор 27&quot; 165 Гц.</p></div><div class="pane" role="tabpanel" id="p-vip" aria-labelledby="t-vip" hidden><div class="tbl"><table><thead><tr><th></th><th>Пн–Чт</th><th>Пт–Нд</th></tr></thead><tbody><tr><th scope="row">1 година</th><td>120 грн</td><td>130 грн</td></tr><tr><th scope="row">3 години</th><td>300 грн</td><td>330 грн</td></tr><tr><th scope="row">5 годин</th><td>500 грн</td><td>550 грн</td></tr><tr><th scope="row">Кібер ніч, 22:00–8:00</th><td>500 грн</td><td>550 грн</td></tr></tbody></table></div><p class="note">Ціна за один ПК. RTX 5060, монітор 27&quot; 240 Гц — грай максимально потужно.</p></div><div class="pane" role="tabpanel" id="p-ps" aria-labelledby="t-ps" hidden><div class="tbl"><table><thead><tr><th></th><th>PS4</th><th>PS5</th></tr></thead><tbody><tr><th scope="row">1 година</th><td>150 грн</td><td>180 грн</td></tr><tr><th scope="row">3 години</th><td>350 грн</td><td>460 грн</td></tr><tr><th scope="row">5 годин</th><td>500 грн</td><td>650 грн</td></tr><tr><th scope="row">Кібер ніч, 22:00–8:00</th><td>400 / 450 грн</td><td>550 / 650 грн</td></tr></tbody></table></div><p class="note">Ціна за консоль. Для ночі: будні / вихідні. 4 консолі, крісла Cougar, понад 30 ігор.</p></div><div class="pane" role="tabpanel" id="p-lounge" aria-labelledby="t-lounge" hidden><div class="tbl"><table><thead><tr><th></th><th>2–3 людини</th><th>4–6 людей</th></tr></thead><tbody><tr><th scope="row">1 година</th><td>220 грн</td><td>300 грн</td></tr><tr><th scope="row">3 години</th><td>600 грн</td><td>750 грн</td></tr><tr><th scope="row">5 годин</th><td>850 грн</td><td>1100 грн</td></tr><tr><th scope="row">Кібер ніч, 22:00–8:00</th><td>700 / 850 грн</td><td>1000 / 1200 грн</td></tr></tbody></table></div><p class="note">Ціна за всю компанію. Для ночі: будні / вихідні. Від 7 людей — доплата 200 грн за кожну наступну людину.</p></div>
+  <div class="pass">
+   <div><b>Абонемент 25 годин — 1750 грн</b><span>70 грн за годину. Діє без обмежень у будні й вихідні.</span></div>
+   <a class="btn" href="#book">Забронювати</a>
   </div>
+ </div>
+</section>
+<section id="pcs" style="padding-bottom:0">
+ <div class="in">
+  <div class="head"><div><div class="eyebrow">Залізо</div><h2>На чому ти граєш</h2></div><p class="sub">Два рівні ПК: PC Zone для щоденної гри і VIP Zone — для тих, кому потрібен максимум FPS.</p></div>
+  <div class="tbl spec"><table><thead><tr><th></th><th>PC Zone <small>від 90 грн/год</small></th><th>VIP Zone <small>від 120 грн/год</small></th></tr></thead><tbody><tr><th scope="row">Процесор</th><td>Intel Core i3-10105F, 3.7 (4.4) ГГц</td><td>Intel Core i5-10600KF, 4.1 (4.8) ГГц</td></tr><tr><th scope="row">Відеокарта</th><td>NVIDIA RTX 4060</td><td>NVIDIA RTX 5060</td></tr><tr><th scope="row">Оперативна пам&#x27;ять</th><td>16 ГБ DDR4 3000 МГц</td><td>16 ГБ DDR4 3200 МГц</td></tr><tr><th scope="row">Накопичувач</th><td>SSD 256 ГБ + HDD 2 ТБ</td><td>SSD 2 ТБ (M.2)</td></tr><tr><th scope="row">Монітор</th><td>27&quot;, 165 Гц, 2 мс</td><td>27&quot;, 240 Гц, 0.5 мс</td></tr><tr><th scope="row">Мишка</th><td>Hator Pulsar 2</td><td>Hator Pulsar 3</td></tr><tr><th scope="row">Клавіатура</th><td>Hator Rockfall TKL Mecha</td><td>Hator Rockfall 2 Mecha</td></tr><tr><th scope="row">Гарнітура</th><td>Hator Hypergang 2</td><td>Hator Hypergang 2</td></tr><tr><th scope="row">Крісло</th><td>Hator Arc S</td><td>Hator Arc S</td></tr></tbody></table></div>
  </div>
 </section>
 <section id="services">
  <div class="in">
-  <div class="head"><div><div class="eyebrow">Що є в клубі</div><h2>Все для гри — і для відпочинку між катками</h2></div><p class="sub">Приходь сам, з друзями або всією командою. У клубі є все, щоб залишитися надовго.</p></div>
-  <div class="grid"><div class="card"><div class="n">01</div><h3>21 ігровий ПК</h3><p>Потужні комп'ютери з підсвіткою і нові крісла Hator.</p><div class="price">Конфігурація ПК — <span class="fill">вкажіть залізо</span></div></div><div class="card"><div class="n">02</div><h3>PlayStation 5 і PS4</h3><p>Консольна зона для FIFA, файтингів і кооперативу.</p><div class="price">Ігри — <span class="fill">список</span></div></div><div class="card"><div class="n">03</div><h3>VR</h3><p>Віртуальна реальність — спробуй те, чого немає вдома.</p><div class="price"><span class="fill">ігри та ціна</span></div></div><div class="card"><div class="n">04</div><h3>Турніри</h3><p>Регулярні турніри з CS, Dota 2 і FIFA.</p><div class="price">Розклад — <span class="fill">додамо</span></div></div><div class="card"><div class="n">05</div><h3>Кухня й напої</h3><p>Смачна їжа та напої, не відходячи від ігрового місця.</p><div class="price">Меню — <span class="fill">додамо</span></div></div><div class="card"><div class="n">06</div><h3>Цілодобово</h3><p>Нічні сесії з друзями або гра після роботи — клуб відкритий 24/7.</p><div class="price">Нічний пакет — <span class="fill">ціна</span></div></div></div>
+  <div class="head"><div><div class="eyebrow">Зони клубу</div><h2>Грай сам, з командою або всією компанією</h2></div><p class="sub">Чотири зони під різний формат — від швидкої катки після роботи до ночі з друзями.</p></div>
+  <div class="grid"><div class="card"><div class="n">01</div><h3>PC Zone</h3><p>Intel i3-10105F, RTX 4060, монітори 27" 165 Гц, периферія й крісла Hator.</p><div class="price">від 90 грн/год</div></div><div class="card"><div class="n">02</div><h3>VIP Zone</h3><p>Intel i5-10600KF, RTX 5060, монітори 27" 240 Гц з відгуком 0.5 мс.</p><div class="price">від 120 грн/год</div></div><div class="card"><div class="n">03</div><h3>PlayStation 4 і 5</h3><p>4 консолі, крісла Cougar, понад 30 ігор: файтинги, спорт, хорори, сюжетні, дитячі.</p><div class="price">від 150 грн/год</div></div><div class="card"><div class="n">04</div><h3>Lounge Zone</h3><p>Для компанії: PS5, фільми й спортивні трансляції, настільні ігри, музика.</p><div class="price">від 220 грн/год за компанію</div></div><div class="card"><div class="n">05</div><h3>Турніри</h3><p>Регулярні турніри з CS, Dota 2 і FIFA.</p><div class="price">Розклад — <span class="fill">додамо</span></div></div><div class="card"><div class="n">06</div><h3>Їжа, напої та музика</h3><p>Смачна їжа та напої, не відходячи від ігрового місця.</p><div class="price">Меню — <span class="fill">додамо</span></div></div></div>
  </div>
 </section>
 
 <section id="gallery" style="padding-top:76px">
  <div class="in">
-  <div class="head"><div><div class="eyebrow">Фото</div><h2>Атмосфера клубу</h2></div><p class="sub">Тут буде більше фото: зал, консольна зона, VR, турніри й кухня.</p></div>
+  <div class="head"><div><div class="eyebrow">Фото</div><h2>Атмосфера клубу</h2></div><p class="sub">Тут буде більше фото: VIP Zone, консолі, Lounge Zone, турніри.</p></div>
   <div class="gal"><img src="img/02.jpg" width="619" height="1100" alt="Зал кіберклубу" loading="lazy"><img src="img/01.jpg" width="619" height="1100" alt="Ігрове місце з підсвіткою" loading="lazy"><img src="img/00.jpg" width="1024" height="1024" alt="Логотип Tanos" loading="lazy"></div>
  </div>
 </section>
@@ -254,7 +276,7 @@ input[type=date],input[type=time]{color-scheme:dark}
 <section id="faq" style="padding-top:0">
  <div class="in split" style="align-items:start">
   <div><div class="eyebrow">Питання</div><h2>Часті питання</h2></div>
-  <div><details open><summary>Скільки коштує година гри?</summary><p>ПК — <span class="fill">___ грн/год</span>, PlayStation 5 — <span class="fill">___ грн/год</span>. Є нічний пакет — <span class="fill">ціна</span>.</p></details><details><summary>Ви справді працюєте цілодобово?</summary><p>Так, клуб відкритий 24/7. Можна прийти після роботи або засидітися з друзями на всю ніч.</p></details><details><summary>Чи можна забронювати місце заздалегідь?</summary><p>Так, через форму на сайті або за телефоном. Заброньоване місце закріплюється саме за тобою.</p></details><details><summary>Як потрапити на турнір?</summary><p>Стеж за анонсами в Instagram @tanos_cyberclub або запитай адміністратора. Розклад турнірів — <span class="fill">додамо</span>.</p></details><details><summary>З якого віку можна грати?</summary><p><span class="fill">вкажіть ваші правила щодо віку</span>.</p></details></div>
+  <div><details open><summary>Скільки коштує година гри?</summary><p>PC Zone — 90 грн у будні й 100 грн у вихідні, VIP Zone — 120 / 130 грн, PlayStation 4 — 150 грн, PlayStation 5 — 180 грн. Пакети на 3 і 5 годин вигідніші.</p></details><details><summary>Що таке «Кібер ніч»?</summary><p>10 годин гри з 22:00 до 8:00 за фіксовану ціну: на ПК — від 350 грн, у VIP Zone — від 500 грн, на PlayStation — від 400 грн.</p></details><details><summary>Чи є абонемент?</summary><p>Так, 25 годин за 1750 грн — це 70 грн за годину. Діє без обмежень у будні й вихідні.</p></details><details><summary>Скільки коштує Lounge Zone?</summary><p>Ціна за всю компанію: від 220 грн за годину для 2–3 людей і від 300 грн для 4–6. Від 7 людей — доплата 200 грн за кожну наступну людину.</p></details><details><summary>Ви справді працюєте цілодобово?</summary><p>Так, клуб відкритий 24/7. Можна прийти після роботи або залишитися на кібер ніч.</p></details><details><summary>З якого віку можна грати?</summary><p><span class="fill">вкажіть ваші правила щодо віку</span>.</p></details></div>
  </div>
 </section>
 <section id="contacts" class="contact">
@@ -273,7 +295,7 @@ input[type=date],input[type=time]{color-scheme:dark}
   <form class="f" novalidate>
    <label>Ім'я<input name="name" id="name" autocomplete="name" placeholder="Як до вас звертатися"></label>
    <label>Телефон<input name="phone" id="phone" type="tel" autocomplete="tel" placeholder="+38 0__ ___ __ __"></label>
-   <label class="full">Що цікавить<select name="topic" id="topic"><option>Бронювання ПК</option><option>PlayStation</option><option>VR</option><option>Турнір</option></select></label>
+   <label class="full">Що цікавить<select name="topic" id="topic"><option>PC Zone</option><option>VIP Zone</option><option>PlayStation</option><option>Lounge Zone для компанії</option><option>Абонемент 25 годин</option><option>Турнір</option></select></label>
    <label class="full">Коментар<textarea name="msg" id="msg" placeholder="Дата, час, скільки вас буде"></textarea></label>
    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
    <div class="full"><button class="btn" type="submit">Надіслати</button></div>
@@ -316,19 +338,52 @@ var SITE_FORMS=(function(){
 
 
 (function(){
- var f=document.getElementById('bookf'),d=document.getElementById('bdate');
- var t=new Date();d.value=t.toISOString().slice(0,10);d.min=d.value;
- function sum(){var dt=d.value?d.value.split('-').reverse().join('.'):'—';
-  document.getElementById('bsum').innerHTML='Твоя бронь:<b>'+f.zone.value+' · '+f.ppl.value+(f.ppl.value=='1'?' гравець':(['2','3','4'].indexOf(f.ppl.value)>=0?' гравці':' гравців'))+'</b>'+dt+' о '+(f.btime.value||'—')+', '+f.dur.value.toLowerCase()}
- ['zone','ppl','bdate','btime','dur'].forEach(function(id){document.getElementById(id).addEventListener('input',sum)});sum();
+ var PR={"pc": {"1": [90, 100], "3": [240, 270], "5": [370, 400], "night": [350, 400]}, "vip": {"1": [120, 130], "3": [300, 330], "5": [500, 550], "night": [500, 550]}, "ps4": {"1": [150, 150], "3": [350, 350], "5": [500, 500], "night": [400, 450]}, "ps5": {"1": [180, 180], "3": [460, 460], "5": [650, 650], "night": [550, 650]}, "lounge3": {"1": [220, 220], "3": [600, 600], "5": [850, 850], "night": [700, 850]}, "lounge6": {"1": [300, 300], "3": [750, 750], "5": [1100, 1100], "night": [1000, 1200]}};
+ var ZN={pc:'PC Zone',vip:'VIP Zone',ps5:'PlayStation 5',ps4:'PlayStation 4',lounge:'Lounge Zone'};
+ var DN={'1':'1 година','3':'3 години','5':'5 годин','night':'кібер ніч 22:00–8:00'};
  var DAYS=['неділя','понеділок','вівторок','середа','четвер','пʼятниця','субота'];
+ var f=document.getElementById('bookf'),d=document.getElementById('bdate'),z=f.zone,pp=f.ppl,du=f.dur,tm=f.btime;
+ function today(){var t=new Date();t.setMinutes(t.getMinutes()-t.getTimezoneOffset());return t.toISOString().slice(0,10)}
+ d.value=today();d.min=d.value;
+ function word(n){n=+n;var m=n%10,h=n%100;if(m==1&&h!=11)return'гравець';if(m>=2&&m<=4&&(h<12||h>14))return'гравці';return'гравців'}
+ function people(n){n=+n;var m=n%10,h=n%100;if(m==1&&h!=11)return'людина';if(m>=2&&m<=4&&(h<12||h>14))return'людини';return'людей'}
+ function calc(){
+  var dt=d.value?new Date(d.value+'T12:00'):new Date(),dow=dt.getDay(),we=(dow==5||dow==6||dow==0)?1:0,n=+pp.value,zv=z.value,dv=du.value,price,how;
+  if(zv=='lounge'){
+   if(n<2)return{text:'Lounge Zone бронюється для компанії від 2 людей',price:0};
+   var base=PR[n<=3?'lounge3':'lounge6'][dv][we],extra=n>6?(n-6)*200:0;price=base+extra;
+   how='за всю компанію'+(extra?' (вкл. доплату '+extra+' грн за '+(n-6)+' '+people(n-6)+')':'');
+  }else{
+   var one=PR[zv][dv][we];
+   if(zv=='pc'||zv=='vip'){price=one*n;how=n>1?n+' × '+one+' грн':'за один ПК'}
+   else{price=one;how='за одну консоль'}
+  }
+  return{price:price,how:how+(we?', тариф вихідного дня':', тариф буднього дня'),dow:dow};
+ }
+ function sum(){
+  document.getElementById('pplLabel').textContent=z.value=='lounge'?'Людей':'Гравців';
+  if(du.value=='night')tm.value='22:00';
+  var r=calc(),dt=d.value?new Date(d.value+'T12:00'):null;
+  var who=z.value=='lounge'?pp.value+' '+people(pp.value):pp.value+' '+word(pp.value);
+  var line=ZN[z.value]+' · '+who+'<br>'+(dt?DAYS[dt.getDay()]+', '+d.value.split('-').reverse().join('.'):'')+' о '+(tm.value||'—')+' · '+DN[du.value];
+  document.getElementById('bsum').innerHTML=line+(r.price?'<b>≈ '+r.price.toLocaleString('uk-UA')+' грн</b><small>'+r.how+'. Остаточну вартість підтвердить адміністратор.</small>':'<small>'+r.text+'</small>');
+  return r;
+ }
+ f.addEventListener('input',function(){if(!d.value)d.value=today();sum()});
+ f.addEventListener('change',sum);sum();
  f.addEventListener('submit',function(e){e.preventDefault();var p=document.getElementById('bphone');
   if(!SITE_FORMS.phoneOk(p))return;
-  var dd=d.value?new Date(d.value+'T12:00'):null;
-  SITE_FORMS.send(f,{type:'booking',zone:f.zone.value,players:f.ppl.value,
-   date:dd?DAYS[dd.getDay()]+', '+d.value.split('-').reverse().join('.'):'',time:f.btime.value,duration:f.dur.value,phone:p.value.trim()},document.getElementById('bok'),'Бронь отримано! Адміністратор звʼяжеться з вами, щоб підтвердити місце.');
+  var r=sum();if(!r.price){document.getElementById('bsum').scrollIntoView({block:'center'});return}
+  var dt=new Date(d.value+'T12:00');
+  SITE_FORMS.send(f,{type:'booking',zone:ZN[z.value],players:pp.value,date:DAYS[dt.getDay()]+', '+d.value.split('-').reverse().join('.'),
+   time:tm.value,duration:DN[du.value],estimate:r.price+' грн ('+r.how+')',phone:p.value.trim()},document.getElementById('bok'),'Бронь отримано! Адміністратор звʼяжеться з вами, щоб підтвердити місце.');
  });
- f.addEventListener('input',function(){if(!d.value){d.value=new Date().toISOString().slice(0,10)}sum()});
+ // вкладки цін
+ var tabs=document.querySelectorAll('.tabs [role=tab]');
+ tabs.forEach(function(t){t.addEventListener('click',function(){
+  tabs.forEach(function(x){x.setAttribute('aria-selected','false');document.getElementById(x.getAttribute('aria-controls')).hidden=true});
+  t.setAttribute('aria-selected','true');document.getElementById(t.getAttribute('aria-controls')).hidden=false;
+ })});
 })();
 
 </script>
